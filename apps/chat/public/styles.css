@@ -215,6 +215,9 @@ textarea:focus-visible,
 
 .agent-selector {
   min-height: 0;
+  /* Keep the natural height inside the scrolling panel. Without this the flex
+     column squashes the box and the agent list spills over the chat history. */
+  flex-shrink: 0;
   margin: 1.5rem 0 1rem;
 }
 
@@ -273,6 +276,7 @@ textarea:focus-visible,
 
 .history-panel {
   min-height: 0;
+  flex-shrink: 0;
   padding-top: 1rem;
   border-top: 1px solid rgb(83 62 135 / 10%);
 }
