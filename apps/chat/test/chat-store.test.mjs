@@ -53,7 +53,7 @@ test("a completed transcript survives closing and reopening SQLite", async (t) =
   assert.equal(page.messages.length, 2);
   assert.equal(page.messages[0].attachments[0].name, "Workshop notes");
   assert.equal(page.messages[1].runId, "run-1");
-  assert.deepEqual(store.health(), { schemaVersion: 1, quickCheck: "ok" });
+  assert.deepEqual(store.health(), { schemaVersion: 3, quickCheck: "ok" });
 
   store.close();
   const reopened = new ChatStore(databasePath);
