@@ -56,7 +56,7 @@
       "risk": "paid_external_read",
       "available": true,
       "modelCallable": true,
-      "mode": "direct_request_defaults_to_standard_paid_with_free_fallback",
+      "mode": "explicit_paid_request_defaults_to_standard_with_free_fallback",
       "workflowId": "phase11StartPaidDomainResearch"
     },
     {
